@@ -10,10 +10,12 @@ Heartrot is in **public beta** (versions 0.9.x). It is free while in beta.
 
 Get the newest installer from the **[latest release](https://github.com/MXDVSA/heartrot-releases/releases/latest)**: the file is called `Heartrot-Setup-x.y.z.exe`.
 
+New to Heartrot? Read the **[Quick Start](QUICKSTART.md)**.
+
 ## What it does
 
 - **ANALYZE**: listens to your take and sets the EQ, de-esser, compressor, level ride and dynamic EQ for it. **WHY?** explains every move, **A/B** compares at matched loudness, **REVERT** undoes it.
-- **Presets**: over 50 starting points in families (Clean Slate, Emo Rap, Trap Metal, Phonk / Drift, Rage / Underground, Adlibs / Doubles, Underworld, Studio Chains), plus your own saved presets and favourites.
+- **Presets**: over 50 starting points in families (Clean Slate, Emo Rap, Trap Metal, Phonk / Drift, Rage / Underground, Adlibs / Doubles, Underworld, Beauty in Decay), plus your own saved presets and favourites.
 - **Tone Match**: load a finished vocal you like (REF) and Heartrot nudges your take's tone toward it.
 - **Everything in one window**: 8-band EQ, two-stage compression, de-esser, saturation, lo-fi, gate, reverb, tempo-synced delay, stereo width.
 
