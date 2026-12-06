@@ -85,3 +85,5 @@ Tell us which preset, what kind of take (rap, sung, scream, whisper…) and what
 - **Licence terms** are shown in the installer. This beta stays free and keeps working after Heartrot 1.0 is released.
 - **New HEARTROT logo** in the top left of the window.
 - The sound hasn't changed: projects and presets from earlier versions load and sound as before.
+
+**New to Heartrot?** Read the [Quick Start guide](https://github.com/MXDVSA/heartrot-releases/blob/main/QUICKSTART.md) (opens without signing in). If HELP > Send feedback asks you to sign in, email heartrotplugin@gmail.com instead.
